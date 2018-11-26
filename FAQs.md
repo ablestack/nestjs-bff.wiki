@@ -1,4 +1,4 @@
-## Why is dotenv not used for configuration?
+## Has the dotenv library been considered for configuration files?
 Originally dotenv was used, but we found that in the end it made more work for our use-case (below) 
 
 **Config Goals**: 
